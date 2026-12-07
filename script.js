@@ -52,6 +52,8 @@ clear.addEventListener("click", function() {
 
     error.innerText = "";
 
-    clear.style.display = "none";
+    clear.style.display = "none";  
+
+    
 
 });
